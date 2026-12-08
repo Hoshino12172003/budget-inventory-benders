@@ -1,0 +1,49 @@
+{
+  "created_at_utc": "2026-12-08T12:06:24.573459+00:00",
+  "identity": {
+    "Gamma": 2,
+    "arm": "FULL",
+    "backend": "process",
+    "case": "XXL10_20260924",
+    "cut_tolerance": 1e-07,
+    "dataset": "SCALING",
+    "experiment": "SMB_COMPONENT_ABLATION_V1",
+    "gap_tolerance": 1e-06,
+    "git": {
+      "head": "b4d20773d5f90892bed44f86b595f480335fd5b3"
+    },
+    "gurobi": [
+      13,
+      0,
+      1
+    ],
+    "gurobi_threads": 1,
+    "input_identity": {
+      "basic_prb": "0105663e91a827c59efb451b600b7c519d7ac99da54957289c2e1833f3e579b4",
+      "instance": "d2f057a0533fba6e8e3b5419ce690989300464926680c869da2a780db712535c",
+      "preparation": "a6423b5501807b7fe7735acc338300f91c236853483b716a607147447cdb1cd4"
+    },
+    "lambda_R": 0.05,
+    "max_iterations": 500,
+    "python": "3.12.7",
+    "reference_objective": 4635874.958431597,
+    "repeat": 1,
+    "selective_separation": false,
+    "source_sha256": {
+      "experiments/run_accelerated_prb_v2_scaling30.py": "bd2050d3844a381e4387b42142747b8a0fb944365986da04cd1ede7931957562",
+      "experiments/run_renault8_prb_v2_paired_v1.py": "ac60e04ae833f7c22b46b2d3c8a0092ab5c54c21a2a51f72f1a92f71080da6f5",
+      "experiments/run_smb_component_ablation.py": "23040410662f3d011e4fb7fa487bebed8a42757308787eba16fcfe27f94ddf69",
+      "experiments/smb_ablation_oracle.py": "cb11c867f0ece21a06ea08c0f412982d357d26074bd4b2b56795439ee0745e5a",
+      "experiments/smb_aggregate_control.py": "495aaeef777314f05d7f8665758c1b5d153fd7542a41277b9eeaecfe55c4e274",
+      "src/robust_inventory_reconfiguration/accelerated_product_risk_budget_benders.py": "56235ff802c169f0ba84d104ca507c99c22d788c96c2278efae384d16258c04e",
+      "src/robust_inventory_reconfiguration/accelerated_product_risk_subproblem.py": "d8b667c8c2d1bf76f4d7f42181b6279cdac3c2d716561d710ae2e76cf70c841b",
+      "src/robust_inventory_reconfiguration/instance.py": "495954eb8cb9b19bcf122612e9b8e13d37c2d110390cb5bccb85def7099072d0",
+      "src/robust_inventory_reconfiguration/product_risk_budget_benders.py": "089d05860baf428a7c49ec851a9f9e5cfcfe6d663adcd303ea1a3c26ed702c78",
+      "src/robust_inventory_reconfiguration/reconfiguration_model.py": "4d341bc365128c2bf3ae4d0d56bd806a9d2f2ea149d8887c04058e70f15dfd2b",
+      "src/robust_inventory_reconfiguration/risk_budget_composition.py": "d5b79b3fd576ae1398bf2bd9931c658686a2a520d3b9fac7380c903c8e7aa47f",
+      "src/robust_inventory_reconfiguration/solver_profile.py": "4e46de5e541a574d46cdd54e575178c452c887eac9e868f62db48a7a3048be19"
+    },
+    "workers": 2
+  },
+  "result_sha256": "90a04c9536e8be3f0c5be5e6c380ae505f58104d7cb12d28a1cb9b5075a886bb"
+}

@@ -1,0 +1,47 @@
+{
+  "cache_hits": 51,
+  "cache_misses": 21,
+  "child_wall_runtime_s": 1.1812545997090638,
+  "core_runtime_s": 1.1393892001360655,
+  "cut_type": "aggregate_global",
+  "cuts": 7,
+  "dynamic_programming_off": false,
+  "estimated_product_model_builds": 8,
+  "exact_cache_off": false,
+  "exact_certification_pass": true,
+  "final_relative_gap": 2.1990448345718892e-16,
+  "global_risk_budget_coupling_error": 2.3283064365386963e-10,
+  "global_risk_budget_coupling_pass": true,
+  "identity": {
+    "arm": "NO_MULTICUT",
+    "case": "210202",
+    "dataset": "RENAULT",
+    "repeat": 1
+  },
+  "iterations": 8,
+  "master_runtime_s": 0.03502000030130148,
+  "model_reuse_off": false,
+  "objective": 1058780.7942496869,
+  "objective_abs_error": 4.656612873077393e-10,
+  "process_parallelism_off": false,
+  "product_solves_avoided": 153,
+  "product_state_solves": 63,
+  "reference_objective": 1058780.7942496864,
+  "risk_budget_runtime_s": 0.0004767002537846565,
+  "runtime_profile": {
+    "aggregate_control": {
+      "aggregate_cuts": 7,
+      "certification_seconds": 0.00010119983926415443,
+      "master_solve_seconds": 0.03502000030130148,
+      "oracle_model_build_seconds": 0.8430616999976337,
+      "oracle_wall_seconds": 0.2317905006930232,
+      "total_seconds": 1.1393892001360655
+    }
+  },
+  "separation_runtime_s": 0.2317905006930232,
+  "source_code_comparison_valid": true,
+  "status": "OPTIMAL",
+  "strict_certification": true,
+  "structure_multicuts_off": true,
+  "workers": 2
+}
