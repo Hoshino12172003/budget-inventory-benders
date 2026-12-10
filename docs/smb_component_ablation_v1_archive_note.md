@@ -1,11 +1,54 @@
-# SMB_COMPONENT_ABLATION_V1 archive note (2026-12-08)
+# SMB_COMPONENT_ABLATION_V1 archive note
 
-Scope: 38 frozen test cases x 6 conditions = 228 result records. Source dataset: SCALING 180 (174 strictly certified); RENAULT 48 (43 strictly certified). Strict successes: 217/228. Unverified 11/228: L10_20260925 five arms excluding NO_MULTICUT; XXL10_20260926 NO_MODEL_REUSE; RENAULT 210330 five arms excluding NO_MULTICUT.
+This branch archives the complete formal payload for 38 frozen cases and six
+conditions: 228 `result.json` files, 228 matching `provenance.json` files, the
+canonical long-form CSV, the execution-layer source files recorded by the
+provenance, and reproducible analysis and verification code.
 
-The bundled analysis uses strictly-certified paired comparisons; it does not retroactively reclassify any unverified cases. Each case was executed once; system timing noise is not quantified by these measurements.
+The archive deliberately excludes transient `worker_logs`, recovered failed
+logs, local installation packages, and credentials. Those files are not part
+of the formal result identity.
 
-IMPORTANT: This bundle contains user-supplied ablation_long.csv plus derived analysis only, NOT the 228 individual result.json/provenance.json pairs, memory monitoring logs, frozen source input files or raw solver logs. For full reproducibility, additionally commit selected local result.json and provenance.json files from experiments/results/smb_component_ablation_v1/SCALING and /RENAULT, and the experiments/*.py plus tests/test_smb_component_ablation.py source from the ablation worktree. DO NOT accidentally commit worker_logs, failed_logs_archive, locally extracted installation package, or sensitive license information.
+## Execution and archive identity
 
-Target branch should be based on experiment/renault8-prb-v2-paired-v1, not main, as main lacks the accelerated implementation. This is a staged PR archive and should not be merged into main without resolving dependent PR stacks and certification review.
+The formal records retain their historical execution Git HEAD:
+`b4d20773d5f90892bed44f86b595f480335fd5b3`. They are not relabelled as results
+solved at the later archive commit.
 
-Source SHA256 ablation_long.csv: 65eb98d8a7b2bc358aa282f998579fac2710d43d86c97565d1e071ba52587e75
+The historical commit alone is not a sufficient byte-level source identity:
+the recorded ablation execution source was a working-tree source bundle. The
+independent archive verifier therefore checks both parts of the evidence chain:
+
+1. the historical execution HEAD exists and is an ancestor of the archive;
+2. every recorded source SHA-256 matches the corresponding source file archived
+   on this branch;
+3. every result SHA-256 matches its immutable provenance record;
+4. path, experiment, dataset, case, arm, input, certification, and CSV identities
+   agree.
+
+This preserves the historical execution identity while allowing verification
+after subsequent documentation and audit commits.
+
+## Certification scope
+
+There are 217 strictly certified records and 11 records that retain their
+original non-strict status. Derived paired analyses include an arm only when
+both `FULL` and that arm are strictly certified for the same frozen case.
+
+`source_code_comparison_valid` is a constant field written by the historical
+runner. It is **not independent source-validation evidence**. Source comparison
+is established only by the verifier's SHA-256 checks against provenance.
+
+## Read-only verification
+
+Run from the repository root:
+
+```powershell
+python experiments/verify_smb_component_ablation_archive.py
+python experiments/analyze_smb_component_ablation_archive.py
+```
+
+The verifier is read-only and does not require the current Git HEAD to equal the
+historical execution HEAD. The analysis script first requires the archive audit
+to pass, then recreates strict pairs, cluster-aware bootstrap intervals,
+Wilcoxon tests, and Holm corrections. Neither command calls an optimizer.

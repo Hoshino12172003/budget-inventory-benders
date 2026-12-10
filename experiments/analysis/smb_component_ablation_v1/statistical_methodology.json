@@ -1,0 +1,21 @@
+{
+  "archive_verification_status": "PASS",
+  "bootstrap": {
+    "ALL_cluster": "dataset-prefixed Scaling seed or Renault case",
+    "RENAULT_cluster": "case",
+    "SCALING_cluster": "shared random seed across L10, XL10 and XXL10",
+    "base_seed": 20261208,
+    "method": "percentile cluster bootstrap of mean log speedup",
+    "replicates": 100000
+  },
+  "geometric_mean": "exp(mean(log(speedup))) over strict pairs",
+  "speedup": "ablation core_runtime_s / FULL core_runtime_s",
+  "strict_pair_rule": "FULL and ablation both retain original strict_certification=true",
+  "wilcoxon": {
+    "alternative": "two-sided",
+    "formal_p_value": "cluster-level mean log speedups",
+    "multiplicity": "Holm correction across five ablation arms within each scope",
+    "sensitivity_p_value": "individual strict pairs",
+    "zero_method": "wilcox"
+  }
+}
