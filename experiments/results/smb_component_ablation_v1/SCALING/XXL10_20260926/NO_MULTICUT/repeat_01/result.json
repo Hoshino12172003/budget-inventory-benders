@@ -1,0 +1,47 @@
+{
+  "cache_hits": 157,
+  "cache_misses": 51,
+  "child_wall_runtime_s": 62.2054138998501,
+  "core_runtime_s": 60.71077290037647,
+  "cut_type": "aggregate_global",
+  "cuts": 11,
+  "dynamic_programming_off": false,
+  "estimated_product_model_builds": 16,
+  "exact_cache_off": false,
+  "exact_certification_pass": true,
+  "final_relative_gap": 3.916891967447231e-16,
+  "global_risk_budget_coupling_error": 1.862645149230957e-09,
+  "global_risk_budget_coupling_pass": true,
+  "identity": {
+    "arm": "NO_MULTICUT",
+    "case": "XXL10_20260926",
+    "dataset": "SCALING",
+    "repeat": 1
+  },
+  "iterations": 12,
+  "master_runtime_s": 0.2193026002496481,
+  "model_reuse_off": false,
+  "objective": 3566562.145531113,
+  "objective_abs_error": 4.190951585769653e-09,
+  "process_parallelism_off": false,
+  "product_solves_avoided": 471,
+  "product_state_solves": 153,
+  "reference_objective": 3566562.1455311086,
+  "risk_budget_runtime_s": 0.000802899245172739,
+  "runtime_profile": {
+    "aggregate_control": {
+      "aggregate_cuts": 11,
+      "certification_seconds": 9.55001451075077e-05,
+      "master_solve_seconds": 0.2193026002496481,
+      "oracle_model_build_seconds": 24.081789799965918,
+      "oracle_wall_seconds": 36.31996309943497,
+      "total_seconds": 60.71077290037647
+    }
+  },
+  "separation_runtime_s": 36.31996309943497,
+  "source_code_comparison_valid": true,
+  "status": "OPTIMAL",
+  "strict_certification": true,
+  "structure_multicuts_off": true,
+  "workers": 2
+}

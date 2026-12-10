@@ -1,0 +1,187 @@
+{
+  "cache_hits": 54,
+  "cache_misses": 30,
+  "child_wall_runtime_s": 27.65633190004155,
+  "core_runtime_s": 27.620517500210553,
+  "cut_type": "product_local_budget",
+  "cuts": 61,
+  "dynamic_programming_off": false,
+  "estimated_product_model_builds": 30,
+  "exact_cache_off": false,
+  "exact_certification_pass": true,
+  "final_relative_gap": 1.1626950743368102e-14,
+  "global_risk_budget_coupling_error": 3.213062882423401e-08,
+  "global_risk_budget_coupling_pass": true,
+  "identity": {
+    "arm": "NO_MODEL_REUSE",
+    "case": "XL10_20260927",
+    "dataset": "SCALING",
+    "repeat": 1
+  },
+  "iterations": 5,
+  "master_runtime_s": 0.07449089922010899,
+  "model_reuse_off": true,
+  "objective": 2763461.3350848677,
+  "objective_abs_error": 3.213062882423401e-08,
+  "process_parallelism_off": false,
+  "product_solves_avoided": 162,
+  "product_state_solves": 90,
+  "reference_objective": 2763461.3350848355,
+  "risk_budget_runtime_s": 0.0002426006831228733,
+  "runtime_profile": {
+    "cache_lookup": {
+      "average_seconds": 3.5666716506793386e-06,
+      "call_count": 84,
+      "maximum_seconds": 0.00029960041865706444,
+      "percent_core": 0.0010847024088335077,
+      "total_seconds": 0.00029960041865706444
+    },
+    "certification_preparation": {
+      "average_seconds": 2.440018579363823e-05,
+      "call_count": 1,
+      "maximum_seconds": 2.440018579363823e-05,
+      "percent_core": 8.834079880455616e-05,
+      "total_seconds": 2.440018579363823e-05
+    },
+    "certification_total": {
+      "average_seconds": 7.319962605834007e-05,
+      "call_count": 1,
+      "maximum_seconds": 7.319962605834007e-05,
+      "percent_core": 0.0002650190245631063,
+      "total_seconds": 7.319962605834007e-05
+    },
+    "cut_construction": {
+      "average_seconds": 3.871907080922808e-06,
+      "call_count": 210,
+      "maximum_seconds": 2.6399735361337662e-05,
+      "percent_core": 0.0029438278518409055,
+      "total_seconds": 0.0008131004869937897
+    },
+    "cut_insertion": {
+      "average_seconds": 4.81311247119161e-05,
+      "call_count": 61,
+      "maximum_seconds": 0.00014249980449676514,
+      "percent_core": 0.010629774070686765,
+      "total_seconds": 0.002935998607426882
+    },
+    "gamma_allocation": {
+      "average_seconds": 4.043344718714555e-05,
+      "call_count": 6,
+      "maximum_seconds": 7.850024849176407e-05,
+      "percent_core": 0.0008783350388747203,
+      "total_seconds": 0.0002426006831228733
+    },
+    "ipc_and_wait_residual": {
+      "average_seconds": 3.7237015831439444,
+      "call_count": 6,
+      "maximum_seconds": 22.342209498863667,
+      "percent_core": 80.88990185898345,
+      "total_seconds": 22.342209498863667
+    },
+    "lb_ub_computation": {
+      "average_seconds": 0.0026845202781260015,
+      "call_count": 5,
+      "maximum_seconds": 0.00416210014373064,
+      "percent_core": 0.04859648770348957,
+      "total_seconds": 0.013422601390630007
+    },
+    "master_model_construction": {
+      "average_seconds": 0.022465799935162067,
+      "call_count": 1,
+      "maximum_seconds": 0.022465799935162067,
+      "percent_core": 0.08133736065948369,
+      "total_seconds": 0.022465799935162067
+    },
+    "master_solve": {
+      "average_seconds": 0.014898179844021798,
+      "call_count": 5,
+      "maximum_seconds": 0.02317299973219633,
+      "percent_core": 0.2696940751365036,
+      "total_seconds": 0.07449089922010899
+    },
+    "miscellaneous_python": {
+      "average_seconds": 0.007406901102513075,
+      "call_count": 1,
+      "maximum_seconds": 0.007406901102513075,
+      "percent_core": 0.026816663020367417,
+      "total_seconds": 0.007406901102513075
+    },
+    "parallel_worker_compute_critical_path": {
+      "average_seconds": 0.739731466708084,
+      "call_count": 6,
+      "maximum_seconds": 4.438388800248504,
+      "percent_core": 16.06917321594235,
+      "total_seconds": 4.438388800248504
+    },
+    "product_model_construction_critical_path": {
+      "average_seconds": 1.464271917939186e-06,
+      "call_count": 14,
+      "maximum_seconds": 7.0999376475811005e-06,
+      "percent_core": 7.421948865003103e-05,
+      "total_seconds": 2.0499806851148605e-05
+    },
+    "product_model_construction_cumulative": {
+      "average_seconds": 1.8927800868238722e-06,
+      "call_count": 14,
+      "maximum_seconds": 7.0999376475811005e-06,
+      "percent_core": 9.593926404649083e-05,
+      "total_seconds": 2.649892121553421e-05
+    },
+    "product_model_update_cumulative": {
+      "average_seconds": 0.007903913330907623,
+      "call_count": 30,
+      "maximum_seconds": 0.011004500091075897,
+      "percent_core": 0.8584828286632251,
+      "total_seconds": 0.2371173999272287
+    },
+    "product_optimization_cumulative": {
+      "average_seconds": 0.2845207733878245,
+      "call_count": 30,
+      "maximum_seconds": 0.3749784999527037,
+      "percent_core": 30.903197963505452,
+      "total_seconds": 8.535623201634735
+    },
+    "product_result_extraction_cumulative": {
+      "average_seconds": 0.00047696665860712527,
+      "call_count": 30,
+      "maximum_seconds": 0.0007732999511063099,
+      "percent_core": 0.0518056903101279,
+      "total_seconds": 0.014308999758213758
+    },
+    "result_processing": {
+      "average_seconds": 3.91999880472819e-06,
+      "call_count": 30,
+      "maximum_seconds": 0.0001175999641418457,
+      "percent_core": 0.0004257703141910691,
+      "total_seconds": 0.0001175999641418457
+    },
+    "serialization_probe": {
+      "average_seconds": 3.811002243310213e-05,
+      "call_count": 20,
+      "maximum_seconds": 0.0007622004486620426,
+      "payload_bytes": 100890,
+      "percent_core": 0.0027595444171392963,
+      "total_seconds": 0.0007622004486620426
+    },
+    "worker_dispatch": {
+      "average_seconds": 6.331000477075577e-05,
+      "call_count": 10,
+      "maximum_seconds": 0.0006331000477075577,
+      "percent_core": 0.0022921368062808075,
+      "total_seconds": 0.0006331000477075577
+    },
+    "worker_startup": {
+      "average_seconds": 0.3581443498842418,
+      "call_count": 2,
+      "maximum_seconds": 0.7162886997684836,
+      "percent_core": 2.5933210692486965,
+      "total_seconds": 0.7162886997684836
+    }
+  },
+  "separation_runtime_s": 26.782378499861807,
+  "source_code_comparison_valid": true,
+  "status": "OPTIMAL",
+  "strict_certification": true,
+  "structure_multicuts_off": false,
+  "workers": 2
+}

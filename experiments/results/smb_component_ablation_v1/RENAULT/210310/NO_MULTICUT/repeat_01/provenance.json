@@ -1,0 +1,53 @@
+{
+  "created_at_utc": "2026-12-08T14:11:59.482377+00:00",
+  "identity": {
+    "Gamma": 2,
+    "arm": "NO_MULTICUT",
+    "backend": "process",
+    "case": "210310",
+    "cut_tolerance": 1e-07,
+    "dataset": "RENAULT",
+    "experiment": "SMB_COMPONENT_ABLATION_V1",
+    "gap_tolerance": 1e-06,
+    "git": {
+      "head": "b4d20773d5f90892bed44f86b595f480335fd5b3"
+    },
+    "gurobi": [
+      13,
+      0,
+      1
+    ],
+    "gurobi_threads": 1,
+    "input_identity": {
+      "direct_reference_sha256": "abb87cd9f99ac7e60656b183dc9bf5028ac3fb5bd61e3db920868745a6eeb6f3",
+      "frozen_input_identity": {
+        "calibration_hash": "8915940c2bbfee479d054c007033da41d45776504e985c6d07302dea74481ff4",
+        "instance_hash": "cea7e89477816218fba3021b71a791fa9f86714cecf253f8a58bb477ce2ddad8",
+        "mapping_hash": "0bcdd7bb99926ed780c56764c531b76971dbb0bf24e77198766a754d9dde95ff",
+        "x0_hash": "66a15c21d4e760c0d31bbe9a15f21216b3fdd37e6b7bf14836025d544b0d117b"
+      }
+    },
+    "lambda_R": 0.05,
+    "max_iterations": 500,
+    "python": "3.12.7",
+    "reference_objective": 714814.5477075904,
+    "repeat": 1,
+    "selective_separation": false,
+    "source_sha256": {
+      "experiments/run_accelerated_prb_v2_scaling30.py": "bd2050d3844a381e4387b42142747b8a0fb944365986da04cd1ede7931957562",
+      "experiments/run_renault8_prb_v2_paired_v1.py": "ac60e04ae833f7c22b46b2d3c8a0092ab5c54c21a2a51f72f1a92f71080da6f5",
+      "experiments/run_smb_component_ablation.py": "23040410662f3d011e4fb7fa487bebed8a42757308787eba16fcfe27f94ddf69",
+      "experiments/smb_ablation_oracle.py": "cb11c867f0ece21a06ea08c0f412982d357d26074bd4b2b56795439ee0745e5a",
+      "experiments/smb_aggregate_control.py": "495aaeef777314f05d7f8665758c1b5d153fd7542a41277b9eeaecfe55c4e274",
+      "src/robust_inventory_reconfiguration/accelerated_product_risk_budget_benders.py": "56235ff802c169f0ba84d104ca507c99c22d788c96c2278efae384d16258c04e",
+      "src/robust_inventory_reconfiguration/accelerated_product_risk_subproblem.py": "d8b667c8c2d1bf76f4d7f42181b6279cdac3c2d716561d710ae2e76cf70c841b",
+      "src/robust_inventory_reconfiguration/instance.py": "495954eb8cb9b19bcf122612e9b8e13d37c2d110390cb5bccb85def7099072d0",
+      "src/robust_inventory_reconfiguration/product_risk_budget_benders.py": "089d05860baf428a7c49ec851a9f9e5cfcfe6d663adcd303ea1a3c26ed702c78",
+      "src/robust_inventory_reconfiguration/reconfiguration_model.py": "4d341bc365128c2bf3ae4d0d56bd806a9d2f2ea149d8887c04058e70f15dfd2b",
+      "src/robust_inventory_reconfiguration/risk_budget_composition.py": "d5b79b3fd576ae1398bf2bd9931c658686a2a520d3b9fac7380c903c8e7aa47f",
+      "src/robust_inventory_reconfiguration/solver_profile.py": "4e46de5e541a574d46cdd54e575178c452c887eac9e868f62db48a7a3048be19"
+    },
+    "workers": 2
+  },
+  "result_sha256": "6ef9fc3b3c6071655b3450c7dafe8c7575a3a547e6941d65a5fbbf22e4a6f161"
+}

@@ -1,0 +1,6 @@
+arm,strict_pairs,unique_seed_clusters,minimum_sizes_per_seed,maximum_sizes_per_seed,shared_seed_dependency_detected
+NO_MULTICUT,29,10,2,3,True
+NO_CACHE,29,10,2,3,True
+NO_MODEL_REUSE,28,10,2,3,True
+ONE_WORKER,29,10,2,3,True
+NO_DP,29,10,2,3,True
